@@ -95,7 +95,8 @@
       "dist/nodes/ApifyUltrasignupRaceScraper/ApifyUltrasignupRaceScraper.node.js",
       "dist/nodes/ApifyGemMkpL1ProductPriceMonitor/ApifyGemMkpL1ProductPriceMonitor.node.js",
       "dist/nodes/ApifyBandsintownEvents/ApifyBandsintownEvents.node.js",
-      "dist/nodes/ApifyBstockLiquidationAuctionMonitor/ApifyBstockLiquidationAuctionMonitor.node.js"
+      "dist/nodes/ApifyBstockLiquidationAuctionMonitor/ApifyBstockLiquidationAuctionMonitor.node.js",
+      "dist/nodes/ApifyTicketcornerEventsScraper/ApifyTicketcornerEventsScraper.node.js"
     ]
   },
   "peerDependencies": {
