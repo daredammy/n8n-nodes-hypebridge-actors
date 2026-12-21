@@ -142,7 +142,6 @@ Browse all Actors on the [Hypebridge Apify Store](https://apify.com/hypebridge).
 | **GoodFirms Agency Scraper** | Extract CRM-ready B2B agency leads, emails, phone numbers, hourly rates, team size & reviews | [hypebridge/goodfirms-agency-scraper](https://apify.com/hypebridge/goodfirms-agency-scraper) |
 | **Economic Calendar API** | Collect normalized macroeconomic releases from Fed, BLS, BEA, FRED, ECB, Eurostat, ONS & BoE | [hypebridge/economic-calendar-api](https://apify.com/hypebridge/economic-calendar-api) |
 | **Whop Campaign Intelligence** | Collect public Content Rewards campaigns, Whop catalog searches & company profiles | [hypebridge/whop-campaign-intelligence](https://apify.com/hypebridge/whop-campaign-intelligence) |
-| **DraftKings Predictions** | Scrape DraftKings Predictions markets, odds & pricing across sports and financial categories | [hypebridge/draftkings-predictions](https://apify.com/hypebridge/draftkings-predictions) |
 | **Eater** | Scrape restaurant guides, maps & city listings from Eater.com | [hypebridge/eater](https://apify.com/hypebridge/eater) |
 | **Blind Post Scraper** | Scrape posts, comments & discussions from TeamBlind | [hypebridge/blind-post-scraper](https://apify.com/hypebridge/blind-post-scraper) |
 | **Escort Alligator / ListCrawler** | Collect public listing cards and optional detail fields from city result pages | [hypebridge/escortalligator-listcrawler](https://apify.com/hypebridge/escortalligator-listcrawler) |

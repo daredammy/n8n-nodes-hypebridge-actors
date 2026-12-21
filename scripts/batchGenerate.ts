@@ -15,7 +15,6 @@ const ACTORS = [
   { id: 'R64PYvu1zKMHv2l6g', name: 'seek-jobstreet-jobsdb-scraper' },
   { id: 'XIUAyRsGZ5I3g1kxi', name: 'find-events' },
   { id: 'RjlsknvHDKDBbrNVX', name: 'eventbrite-search' },
-  { id: '9H947AEOMEGDjwWQF', name: 'draftkings-predictions' },
   { id: 'RNlctZLFgonQhtzMy', name: 'eater' },
   { id: 'h4IM5lZDxLlFcQ3yx', name: 'blind-post-scraper' },
   { id: 'roLLcGwYo8k6afKnH', name: 'eventnoire' },
