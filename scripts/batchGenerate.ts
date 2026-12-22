@@ -59,6 +59,7 @@ const ACTORS = [
   { id: '7k3LKYfhPg61mVvSO', name: 'ticketcorner-events-scraper' },
   { id: 'HANRzho7aUw43oITz', name: 'us-certificate-of-need-filings' },
   { id: 'GZaPB0XsulMlqirHC', name: 'fda-form-483-observations-pdf' },
+  { id: '358JqU0oiabnMDkTp', name: 'india-parivesh-eac-minutes-capex-leads' },
 ];
 
 const PACKAGE_NAME = 'n8n-nodes-hypebridge-actors';

@@ -1,0 +1,23 @@
+{
+  "node": "n8n-nodes-base.apifyIndiaPariveshEacMinutesCapexLeads",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Data & Storage",
+    "Marketing & Content"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://apify.com/hypebridge/india-parivesh-eac-minutes-capex-leads"
+      }
+    ]
+  },
+  "alias": [
+    "india parivesh eac minutes capex leads",
+    "apify",
+    "scraper",
+    "automation",
+    "hypebridge"
+  ]
+}

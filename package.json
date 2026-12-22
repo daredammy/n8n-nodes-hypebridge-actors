@@ -97,7 +97,8 @@
       "dist/nodes/ApifyBstockLiquidationAuctionMonitor/ApifyBstockLiquidationAuctionMonitor.node.js",
       "dist/nodes/ApifyTicketcornerEventsScraper/ApifyTicketcornerEventsScraper.node.js",
       "dist/nodes/ApifyUsCertificateOfNeedFilings/ApifyUsCertificateOfNeedFilings.node.js",
-      "dist/nodes/ApifyFdaForm483ObservationsPdf/ApifyFdaForm483ObservationsPdf.node.js"
+      "dist/nodes/ApifyFdaForm483ObservationsPdf/ApifyFdaForm483ObservationsPdf.node.js",
+      "dist/nodes/ApifyIndiaPariveshEacMinutesCapexLeads/ApifyIndiaPariveshEacMinutesCapexLeads.node.js"
     ]
   },
   "peerDependencies": {
