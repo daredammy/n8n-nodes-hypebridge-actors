@@ -43,6 +43,20 @@ export function buildActorInput(
 		maxItems: context.getNodeParameter('maxItems', itemIndex, 200),
 		// Get filing details (getFilingDetails)
 		getFilingDetails: context.getNodeParameter('getFilingDetails', itemIndex, false),
+		// Include GA appeals (includeGaAppeals)
+		includeGaAppeals: context.getNodeParameter('includeGaAppeals', itemIndex, false),
+		// Include GA extensions (includeGaExtensions)
+		includeGaExtensions: context.getNodeParameter('includeGaExtensions', itemIndex, false),
+		// Include NC exemptions & no-reviews (includeNcExemptions)
+		includeNcExemptions: context.getNodeParameter('includeNcExemptions', itemIndex, false),
+		// Include NC issued certificates (includeNcCertificates)
+		includeNcCertificates: context.getNodeParameter('includeNcCertificates', itemIndex, false),
+		// Include NC written comments (includeNcComments)
+		includeNcComments: context.getNodeParameter('includeNcComments', itemIndex, false),
+		// Parse deep NC findings (includeDeepFindings)
+		includeDeepFindings: context.getNodeParameter('includeDeepFindings', itemIndex, false),
+		// Include reference metadata in OUTPUT (includeReferenceData)
+		includeReferenceData: context.getNodeParameter('includeReferenceData', itemIndex, false),
 		// Feed mode (mode)
 		...getOptionalParam(context, 'mode', itemIndex),
 		// North Carolina review cycles (ncReviewCycles)
@@ -113,7 +127,63 @@ export const actorProperties: INodeProperties[] = [
   {
     "displayName": "Get filing details",
     "name": "getFilingDetails",
-    "description": "Look up matched NC notices, findings and decision letters for available applicant details. Published NC decisions are included in the base feed.",
+    "description": "Look up matched NC public hearings reports, single-project notices, findings, and decision letters for applicants, timetables, approved capital expenditures, conditions, and appeal deadlines. Published NC decisions are included in the base feed.",
+    "required": false,
+    "default": false,
+    "type": "boolean"
+  },
+  {
+    "displayName": "Include GA appeals",
+    "name": "includeGaAppeals",
+    "description": "Emit Georgia Appealed Determinations and Appealed CON Projects from the same report PDF (no extra HTTP requests).",
+    "required": false,
+    "default": false,
+    "type": "boolean"
+  },
+  {
+    "displayName": "Include GA extensions",
+    "name": "includeGaExtensions",
+    "description": "Emit Georgia Requests for Extended Implementation/Effective Period with approved costs and extended mandatory completion dates.",
+    "required": false,
+    "default": false,
+    "type": "boolean"
+  },
+  {
+    "displayName": "Include NC exemptions & no-reviews",
+    "name": "includeNcExemptions",
+    "description": "Collect North Carolina No Reviews and Exemptions HTML table rows matching the selected review-cycle window.",
+    "required": false,
+    "default": false,
+    "type": "boolean"
+  },
+  {
+    "displayName": "Include NC issued certificates",
+    "name": "includeNcCertificates",
+    "description": "Join recent North Carolina Certificates Issued PDFs for certificate issuance dates, approved capital expenditures, and first progress report due dates.",
+    "required": false,
+    "default": false,
+    "type": "boolean"
+  },
+  {
+    "displayName": "Include NC written comments",
+    "name": "includeNcComments",
+    "description": "Attach written comment counts and commenting party names from North Carolina comments/index.html when matched by project ID.",
+    "required": false,
+    "default": false,
+    "type": "boolean"
+  },
+  {
+    "displayName": "Parse deep NC findings",
+    "name": "includeDeepFindings",
+    "description": "Extract full NC findings PDFs (up to 150 pages) for capital cost breakdowns, funding sources, statutory criteria conformity, parent ownership, and pro forma summaries.",
+    "required": false,
+    "default": false,
+    "type": "boolean"
+  },
+  {
+    "displayName": "Include reference metadata in OUTPUT",
+    "name": "includeReferenceData",
+    "description": "Save GA need projections, batching calendar, Appeal Panel roster, portal metadata, NC review schedule text, and annual CON cost thresholds under referenceData in the OUTPUT record.",
     "required": false,
     "default": false,
     "type": "boolean"
