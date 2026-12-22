@@ -57,6 +57,7 @@ const ACTORS = [
   { id: 's2bk8spIxRn9Z9Byp', name: 'bandsintown-events' },
   { id: 'zvvW8eaZSGbFn1hVL', name: 'bstock-liquidation-auction-monitor' },
   { id: '7k3LKYfhPg61mVvSO', name: 'ticketcorner-events-scraper' },
+  { id: 'HANRzho7aUw43oITz', name: 'us-certificate-of-need-filings' },
 ];
 
 const PACKAGE_NAME = 'n8n-nodes-hypebridge-actors';
