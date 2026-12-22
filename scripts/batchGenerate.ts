@@ -58,6 +58,7 @@ const ACTORS = [
   { id: 'zvvW8eaZSGbFn1hVL', name: 'bstock-liquidation-auction-monitor' },
   { id: '7k3LKYfhPg61mVvSO', name: 'ticketcorner-events-scraper' },
   { id: 'HANRzho7aUw43oITz', name: 'us-certificate-of-need-filings' },
+  { id: 'GZaPB0XsulMlqirHC', name: 'fda-form-483-observations-pdf' },
 ];
 
 const PACKAGE_NAME = 'n8n-nodes-hypebridge-actors';

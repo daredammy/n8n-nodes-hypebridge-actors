@@ -1,0 +1,23 @@
+{
+  "node": "n8n-nodes-base.apifyFdaForm483ObservationsPdf",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Data & Storage",
+    "Marketing & Content"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://apify.com/hypebridge/fda-form-483-observations-pdf"
+      }
+    ]
+  },
+  "alias": [
+    "fda form 483 observations pdf",
+    "apify",
+    "scraper",
+    "automation",
+    "hypebridge"
+  ]
+}
